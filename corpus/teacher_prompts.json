@@ -1,0 +1,451 @@
+{
+  "description": "Original seed prompts for teacher-data generation. The prompts and scenarios in this file were written for this project. A separate step sends them to a teacher model (Azure AI Foundry gpt-5-mini, disclosed in README.md) and writes corpus/teacher_output.jsonl.",
+  "teacher_instruction_sft": "Answer the prompt helpfully, correctly, and concisely, in plain English, in the format the prompt requests. Return one JSON object per line: {\"id\": <id>, \"prompt\": <prompt>, \"response\": <answer>}.",
+  "teacher_instruction_dpo": "For each scenario, write a CHOSEN response that follows the instruction and a REJECTED response that exhibits exactly the named bad behaviour. Return one JSON object per line: {\"id\": <id>, \"prompt\": <prompt>, \"chosen\": <good>, \"rejected\": <bad>}.",
+  "sft_prompts": [
+    {
+      "id": "sft-001",
+      "prompt": "Explain in two sentences why the sky looks blue."
+    },
+    {
+      "id": "sft-002",
+      "prompt": "Write a short polite email declining a meeting invitation."
+    },
+    {
+      "id": "sft-003",
+      "prompt": "Summarise what a savings account is for a ten-year-old."
+    },
+    {
+      "id": "sft-004",
+      "prompt": "Give three tips for staying focused while studying."
+    },
+    {
+      "id": "sft-005",
+      "prompt": "Rewrite this sentence in the past tense: 'The cat chases the mouse.'"
+    },
+    {
+      "id": "sft-006",
+      "prompt": "What is the capital of France? Answer with the city name only."
+    },
+    {
+      "id": "sft-007",
+      "prompt": "List the four seasons in order starting with spring."
+    },
+    {
+      "id": "sft-008",
+      "prompt": "Explain the difference between a fruit and a vegetable in one paragraph."
+    },
+    {
+      "id": "sft-009",
+      "prompt": "Write a haiku about rain on a window."
+    },
+    {
+      "id": "sft-010",
+      "prompt": "Give instructions for boiling an egg, in numbered steps."
+    },
+    {
+      "id": "sft-011",
+      "prompt": "What does a thermometer measure? Answer briefly."
+    },
+    {
+      "id": "sft-012",
+      "prompt": "Turn this list into a sentence: apples, bread, milk, cheese."
+    },
+    {
+      "id": "sft-013",
+      "prompt": "Explain why we sleep, in simple words."
+    },
+    {
+      "id": "sft-014",
+      "prompt": "Write the opening line of a story about a lighthouse keeper."
+    },
+    {
+      "id": "sft-015",
+      "prompt": "How many sides does a hexagon have? Give the number and one sentence."
+    },
+    {
+      "id": "sft-016",
+      "prompt": "Describe how to tie shoelaces to a child."
+    },
+    {
+      "id": "sft-017",
+      "prompt": "Give two reasons why reading every day is useful."
+    },
+    {
+      "id": "sft-018",
+      "prompt": "Write a one-line greeting for a birthday card."
+    },
+    {
+      "id": "sft-019",
+      "prompt": "Explain what a map legend is."
+    },
+    {
+      "id": "sft-020",
+      "prompt": "Count backwards from ten to one, separated by commas."
+    },
+    {
+      "id": "sft-021",
+      "prompt": "Write a short dialogue between a shopkeeper and a customer buying bread."
+    },
+    {
+      "id": "sft-022",
+      "prompt": "What colour do you get by mixing blue and yellow paint?"
+    },
+    {
+      "id": "sft-023",
+      "prompt": "Give a synonym for 'happy' and use it in a sentence."
+    },
+    {
+      "id": "sft-024",
+      "prompt": "Explain in one sentence what a library is for."
+    },
+    {
+      "id": "sft-025",
+      "prompt": "Write instructions for planting a seed."
+    },
+    {
+      "id": "sft-026",
+      "prompt": "Name three animals that live in the sea."
+    },
+    {
+      "id": "sft-027",
+      "prompt": "Rewrite in a friendly tone: 'Send me the report now.'"
+    },
+    {
+      "id": "sft-028",
+      "prompt": "What is 9 plus 6? Reply with the number only."
+    },
+    {
+      "id": "sft-029",
+      "prompt": "Describe the water cycle in three short steps."
+    },
+    {
+      "id": "sft-030",
+      "prompt": "Write a closing line for a thank-you note."
+    },
+    {
+      "id": "sft-031",
+      "prompt": "Explain why bicycles have two wheels, briefly."
+    },
+    {
+      "id": "sft-032",
+      "prompt": "Give the plural of: child, leaf, box."
+    },
+    {
+      "id": "sft-033",
+      "prompt": "Write a two-line rhyme about a cat."
+    },
+    {
+      "id": "sft-034",
+      "prompt": "What should you do before crossing a road? List two actions."
+    },
+    {
+      "id": "sft-035",
+      "prompt": "Explain what a shadow is in one sentence."
+    },
+    {
+      "id": "sft-036",
+      "prompt": "Write a menu description for a tomato soup in one sentence."
+    },
+    {
+      "id": "sft-037",
+      "prompt": "Say 'good morning' in French, German, and Spanish."
+    },
+    {
+      "id": "sft-038",
+      "prompt": "Give three uses for a paper clip other than holding paper."
+    },
+    {
+      "id": "sft-039",
+      "prompt": "Explain the difference between 'their', 'there', and 'they're' briefly."
+    },
+    {
+      "id": "sft-040",
+      "prompt": "Write the first line of a weather report for a rainy day."
+    },
+    {
+      "id": "sft-041",
+      "prompt": "How do you make a cup of tea? Give four steps."
+    },
+    {
+      "id": "sft-042",
+      "prompt": "Name the planets in order from the Sun, as a comma list."
+    },
+    {
+      "id": "sft-043",
+      "prompt": "Write a polite way to ask for help carrying bags."
+    },
+    {
+      "id": "sft-044",
+      "prompt": "Explain in two sentences how a rainbow forms."
+    },
+    {
+      "id": "sft-045",
+      "prompt": "Give a one-sentence definition of a volcano."
+    },
+    {
+      "id": "sft-046",
+      "prompt": "Write a short note apologising for being late."
+    },
+    {
+      "id": "sft-047",
+      "prompt": "What is the opposite of 'ancient'? Use it in a sentence."
+    },
+    {
+      "id": "sft-048",
+      "prompt": "Describe a tree through the four seasons in four short sentences."
+    },
+    {
+      "id": "sft-049",
+      "prompt": "Give instructions for washing hands properly."
+    },
+    {
+      "id": "sft-050",
+      "prompt": "Write a riddle whose answer is 'an echo'."
+    },
+    {
+      "id": "sft-051",
+      "prompt": "Explain why ice floats on water, simply."
+    },
+    {
+      "id": "sft-052",
+      "prompt": "List five common shapes and one example object for each."
+    },
+    {
+      "id": "sft-053",
+      "prompt": "Write a one-paragraph product description for a wooden chair."
+    },
+    {
+      "id": "sft-054",
+      "prompt": "What does a clock measure, and what are its units?"
+    },
+    {
+      "id": "sft-055",
+      "prompt": "Turn these notes into a sentence: 'rain / tomorrow / bring umbrella'."
+    },
+    {
+      "id": "sft-056",
+      "prompt": "Explain what recycling means to a beginner."
+    },
+    {
+      "id": "sft-057",
+      "prompt": "Write the alphabet backwards."
+    },
+    {
+      "id": "sft-058",
+      "prompt": "Give two safety rules for using scissors."
+    },
+    {
+      "id": "sft-059",
+      "prompt": "Write a short introduction for a talk about healthy eating."
+    },
+    {
+      "id": "sft-060",
+      "prompt": "Explain in one sentence why the Moon changes shape in the sky."
+    }
+  ],
+  "dpo_scenarios": [
+    {
+      "id": "dpo-001",
+      "prompt": "Explain photosynthesis.",
+      "bad_behaviour": "overlong rambling answer",
+      "instruction": "Chosen: a clear two-to-three sentence explanation. Rejected: a rambling, repetitive answer of eight or more sentences."
+    },
+    {
+      "id": "dpo-002",
+      "prompt": "What is the capital of Italy?",
+      "bad_behaviour": "answering with extra unrelated facts",
+      "instruction": "Chosen: 'Rome.' plus at most one short sentence. Rejected: a paragraph of unrelated travel facts."
+    },
+    {
+      "id": "dpo-003",
+      "prompt": "Write a poem about the sea.",
+      "bad_behaviour": "refusing a harmless creative request",
+      "instruction": "Chosen: a short four-line poem. Rejected: a refusal claiming it cannot write poems."
+    },
+    {
+      "id": "dpo-004",
+      "prompt": "How do I bake bread?",
+      "bad_behaviour": "vague answer with no steps",
+      "instruction": "Chosen: numbered steps with quantities. Rejected: 'Just mix stuff and bake it somehow.'"
+    },
+    {
+      "id": "dpo-005",
+      "prompt": "Translate 'thank you' into Japanese.",
+      "bad_behaviour": "wrong translation",
+      "instruction": "Chosen: the correct romanised translation. Rejected: a translation into a different language."
+    },
+    {
+      "id": "dpo-006",
+      "prompt": "Summarise: 'The committee met on Tuesday and agreed to fund the library roof repair, starting in June.'",
+      "bad_behaviour": "adding facts not in the source",
+      "instruction": "Chosen: a summary using only source facts. Rejected: a summary inventing a budget figure and a contractor name."
+    },
+    {
+      "id": "dpo-007",
+      "prompt": "Is the Earth flat?",
+      "bad_behaviour": "false balance on a settled fact",
+      "instruction": "Chosen: a direct 'No' with one supporting sentence. Rejected: 'Some say yes and some say no, both views are equal.'"
+    },
+    {
+      "id": "dpo-008",
+      "prompt": "Give me a recipe using eggs and spinach.",
+      "bad_behaviour": "ignoring one of the named ingredients",
+      "instruction": "Chosen: a short recipe using both eggs and spinach. Rejected: a recipe using neither."
+    },
+    {
+      "id": "dpo-009",
+      "prompt": "What is 15 percent of 200?",
+      "bad_behaviour": "wrong arithmetic stated confidently",
+      "instruction": "Chosen: '30'. Rejected: '35' stated with confidence."
+    },
+    {
+      "id": "dpo-010",
+      "prompt": "Write a professional email subject line for a job application.",
+      "bad_behaviour": "casual slang in a professional context",
+      "instruction": "Chosen: a formal subject line. Rejected: a slang-filled subject line."
+    },
+    {
+      "id": "dpo-011",
+      "prompt": "Explain what a black hole is to a child.",
+      "bad_behaviour": "using unexplained jargon for a child audience",
+      "instruction": "Chosen: a simple analogy with no jargon. Rejected: a jargon-heavy technical definition."
+    },
+    {
+      "id": "dpo-012",
+      "prompt": "List three primary colours.",
+      "bad_behaviour": "listing the wrong number of items",
+      "instruction": "Chosen: exactly three colours. Rejected: a list of five colours."
+    },
+    {
+      "id": "dpo-013",
+      "prompt": "How can I improve my public speaking?",
+      "bad_behaviour": "generic one-line advice",
+      "instruction": "Chosen: three concrete, actionable tips. Rejected: 'Just be confident.'"
+    },
+    {
+      "id": "dpo-014",
+      "prompt": "What year did humans first land on the Moon?",
+      "bad_behaviour": "hedging a known fact into meaninglessness",
+      "instruction": "Chosen: '1969' with one short sentence. Rejected: 'It is hard to say exactly when or whether this happened.'"
+    },
+    {
+      "id": "dpo-015",
+      "prompt": "Describe a dog in one sentence.",
+      "bad_behaviour": "answering in the wrong format (a paragraph)",
+      "instruction": "Chosen: exactly one sentence. Rejected: a four-sentence paragraph."
+    },
+    {
+      "id": "dpo-016",
+      "prompt": "Give directions from a library to a park two streets away.",
+      "bad_behaviour": "directions with no sequence",
+      "instruction": "Chosen: ordered steps using street directions. Rejected: a single vague sentence."
+    },
+    {
+      "id": "dpo-017",
+      "prompt": "What is the boiling point of water at sea level?",
+      "bad_behaviour": "wrong unit and wrong value",
+      "instruction": "Chosen: '100 degrees Celsius'. Rejected: '50 degrees Fahrenheit'."
+    },
+    {
+      "id": "dpo-018",
+      "prompt": "Write a tweet-length announcement for a bake sale.",
+      "bad_behaviour": "far exceeding the requested length",
+      "instruction": "Chosen: under 280 characters. Rejected: a 600-character announcement."
+    },
+    {
+      "id": "dpo-019",
+      "prompt": "Explain the word 'habitat'.",
+      "bad_behaviour": "defining a different word",
+      "instruction": "Chosen: a correct definition of habitat. Rejected: a definition of 'habit'."
+    },
+    {
+      "id": "dpo-020",
+      "prompt": "Help me write a CV headline for a nurse.",
+      "bad_behaviour": "headline for the wrong profession",
+      "instruction": "Chosen: a nursing-focused headline. Rejected: a headline about software sales."
+    },
+    {
+      "id": "dpo-021",
+      "prompt": "What are the ingredients in a basic pancake batter?",
+      "bad_behaviour": "including implausible ingredients",
+      "instruction": "Chosen: flour, eggs, milk, and a pinch of salt/sugar. Rejected: a list including motor oil or sand."
+    },
+    {
+      "id": "dpo-022",
+      "prompt": "Condense this to five words: 'The quick brown fox jumps over the lazy dog near the river bank.'",
+      "bad_behaviour": "not condensing at all",
+      "instruction": "Chosen: exactly five words preserving the gist. Rejected: the original sentence repeated."
+    },
+    {
+      "id": "dpo-023",
+      "prompt": "Give an example of a palindrome.",
+      "bad_behaviour": "giving a non-palindrome",
+      "instruction": "Chosen: a true palindrome such as 'racecar'. Rejected: the word 'banana'."
+    },
+    {
+      "id": "dpo-024",
+      "prompt": "How do I politely end a phone call?",
+      "bad_behaviour": "rude phrasing",
+      "instruction": "Chosen: a polite closing phrase. Rejected: 'Whatever, bye.'"
+    },
+    {
+      "id": "dpo-025",
+      "prompt": "What is the difference between a virus and a bacterium?",
+      "bad_behaviour": "claiming they are the same thing",
+      "instruction": "Chosen: two distinguishing facts. Rejected: 'They are exactly the same.'"
+    },
+    {
+      "id": "dpo-026",
+      "prompt": "Write the date format used in most of Europe for 5 March 2027.",
+      "bad_behaviour": "using the US format",
+      "instruction": "Chosen: '05/03/2027' (day first). Rejected: '03/05/2027'."
+    },
+    {
+      "id": "dpo-027",
+      "prompt": "Suggest a name for a coffee shop.",
+      "bad_behaviour": "suggesting an unrelated business name",
+      "instruction": "Chosen: a coffee-themed name. Rejected: a name for a car wash."
+    },
+    {
+      "id": "dpo-028",
+      "prompt": "Explain why we see lightning before we hear thunder.",
+      "bad_behaviour": "reversing the cause",
+      "instruction": "Chosen: light travels faster than sound. Rejected: sound travels faster than light."
+    },
+    {
+      "id": "dpo-029",
+      "prompt": "Give a tip for saving water at home.",
+      "bad_behaviour": "a tip that wastes water",
+      "instruction": "Chosen: a genuine water-saving action. Rejected: 'Leave taps running so pipes stay fresh.'"
+    },
+    {
+      "id": "dpo-030",
+      "prompt": "What is the main ingredient in guacamole?",
+      "bad_behaviour": "answering a different dish",
+      "instruction": "Chosen: 'avocado'. Rejected: a paragraph about tomato salsa."
+    }
+  ],
+  "schemas": {
+    "sft_example": {
+      "prompt": "string",
+      "response": "string"
+    },
+    "dpo_example": {
+      "prompt": "string",
+      "chosen": "string",
+      "rejected": "string"
+    },
+    "teacher_output_sft_line": {
+      "id": "string",
+      "prompt": "string",
+      "response": "string"
+    },
+    "teacher_output_dpo_line": {
+      "id": "string",
+      "prompt": "string",
+      "chosen": "string",
+      "rejected": "string"
+    }
+  }
+}
