@@ -1,0 +1,4 @@
+# CPU-only PyTorch is the single dependency. On the Azure VM, run_all.sh
+# installs it from the official CPU wheel index:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch
+torch>=2.0
