@@ -1,0 +1,3 @@
+{"tokenizer_path": "runs/micro/tokenizer.json", "data_path": "runs/micro/sft.jsonl",
+ "init_checkpoint": "runs/micro/pretrain/ckpt_final.pt", "out_dir": "runs/micro/sft",
+ "batch_size": 4, "steps": 10, "lr": 0.0005, "seed": 1234}
