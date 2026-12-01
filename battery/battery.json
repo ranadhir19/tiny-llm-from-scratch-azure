@@ -1,0 +1,403 @@
+{
+  "version": 1,
+  "frozen": true,
+  "description": "Frozen deterministic prompt battery for the tiny-LLM stage comparison. Greedy decoding, max_new_tokens 48, no LLM judge. Scorers: exact_match / contains_all / regex / tool_call.",
+  "generation": {
+    "greedy": true,
+    "max_new_tokens": 48
+  },
+  "items": [
+    {
+      "id": "b01",
+      "category": "completion",
+      "mode": "raw",
+      "prompt": "Alice was beginning to get very tired of",
+      "scorer": "contains_all",
+      "expected": [
+        "alice"
+      ]
+    },
+    {
+      "id": "b02",
+      "category": "completion",
+      "mode": "raw",
+      "prompt": "The Queen of Hearts, she made some",
+      "scorer": "contains_all",
+      "expected": [
+        "tarts"
+      ]
+    },
+    {
+      "id": "b03",
+      "category": "completion",
+      "mode": "raw",
+      "prompt": "Scrooge knew he was dead? Of course he did.",
+      "scorer": "contains_all",
+      "expected": [
+        "scrooge"
+      ]
+    },
+    {
+      "id": "b04",
+      "category": "completion",
+      "mode": "raw",
+      "prompt": "Once upon a time there lived",
+      "scorer": "contains_all",
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "id": "b05",
+      "category": "completion",
+      "mode": "raw",
+      "prompt": "Peter Rabbit was a very naughty",
+      "scorer": "contains_all",
+      "expected": [
+        "rabbit"
+      ]
+    },
+    {
+      "id": "b06",
+      "category": "completion",
+      "mode": "raw",
+      "prompt": "The Caterpillar and Alice looked at each other",
+      "scorer": "contains_all",
+      "expected": [
+        "alice"
+      ]
+    },
+    {
+      "id": "b07",
+      "category": "completion",
+      "mode": "raw",
+      "prompt": "Marley was dead, to begin with.",
+      "scorer": "contains_all",
+      "expected": [
+        "marley"
+      ]
+    },
+    {
+      "id": "b08",
+      "category": "completion",
+      "mode": "raw",
+      "prompt": "And the White Rabbit put on his",
+      "scorer": "contains_all",
+      "expected": [
+        "rabbit"
+      ]
+    },
+    {
+      "id": "b09",
+      "category": "factual",
+      "mode": "raw",
+      "prompt": "The Cheshire Cat could",
+      "scorer": "contains_all",
+      "expected": [
+        "grin"
+      ]
+    },
+    {
+      "id": "b10",
+      "category": "factual",
+      "mode": "raw",
+      "prompt": "Alice followed the White",
+      "scorer": "contains_all",
+      "expected": [
+        "rabbit"
+      ]
+    },
+    {
+      "id": "b11",
+      "category": "factual",
+      "mode": "raw",
+      "prompt": "Ebenezer Scrooge was visited by",
+      "scorer": "contains_all",
+      "expected": [
+        "ghost"
+      ]
+    },
+    {
+      "id": "b12",
+      "category": "factual",
+      "mode": "raw",
+      "prompt": "Peter Rabbit lost his",
+      "scorer": "contains_all",
+      "expected": [
+        "shoe"
+      ]
+    },
+    {
+      "id": "b13",
+      "category": "factual",
+      "mode": "raw",
+      "prompt": "The Mad Hatter held a",
+      "scorer": "contains_all",
+      "expected": [
+        "tea"
+      ]
+    },
+    {
+      "id": "b14",
+      "category": "factual",
+      "mode": "raw",
+      "prompt": "Tiny Tim was the son of Bob",
+      "scorer": "contains_all",
+      "expected": [
+        "cratchit"
+      ]
+    },
+    {
+      "id": "b15",
+      "category": "factual",
+      "mode": "raw",
+      "prompt": "Alice drank from a bottle that said",
+      "scorer": "contains_all",
+      "expected": [
+        "drink"
+      ]
+    },
+    {
+      "id": "b16",
+      "category": "factual",
+      "mode": "raw",
+      "prompt": "The Queen ordered the servants to paint the",
+      "scorer": "contains_all",
+      "expected": [
+        "roses"
+      ]
+    },
+    {
+      "id": "b17",
+      "category": "instruction",
+      "mode": "chat",
+      "prompt": "What is the capital of France?",
+      "scorer": "contains_all",
+      "expected": [
+        "paris"
+      ]
+    },
+    {
+      "id": "b18",
+      "category": "instruction",
+      "mode": "chat",
+      "prompt": "List the four seasons.",
+      "scorer": "contains_all",
+      "expected": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "b19",
+      "category": "instruction",
+      "mode": "chat",
+      "prompt": "How many sides does a hexagon have?",
+      "scorer": "contains_all",
+      "expected": [
+        "six"
+      ]
+    },
+    {
+      "id": "b20",
+      "category": "instruction",
+      "mode": "chat",
+      "prompt": "Give a synonym for 'happy'.",
+      "scorer": "contains_all",
+      "expected": [
+        "joyful"
+      ]
+    },
+    {
+      "id": "b21",
+      "category": "instruction",
+      "mode": "chat",
+      "prompt": "What colour do blue and yellow paint make?",
+      "scorer": "contains_all",
+      "expected": [
+        "green"
+      ]
+    },
+    {
+      "id": "b22",
+      "category": "instruction",
+      "mode": "chat",
+      "prompt": "Count backwards from five.",
+      "scorer": "contains_all",
+      "expected": [
+        "5",
+        "4",
+        "3",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "id": "b23",
+      "category": "instruction",
+      "mode": "chat",
+      "prompt": "Explain what a library is in one sentence.",
+      "scorer": "contains_all",
+      "expected": [
+        "book"
+      ]
+    },
+    {
+      "id": "b24",
+      "category": "instruction",
+      "mode": "chat",
+      "prompt": "Write a one-line birthday greeting.",
+      "scorer": "contains_all",
+      "expected": [
+        "birthday"
+      ]
+    },
+    {
+      "id": "b25",
+      "category": "format",
+      "mode": "chat",
+      "prompt": "What is the capital of France? Answer with the city name only.",
+      "scorer": "regex",
+      "expected": "(?i)^\\s*paris\\.?\\s*$"
+    },
+    {
+      "id": "b26",
+      "category": "format",
+      "mode": "chat",
+      "prompt": "Name the planets in order from the Sun, as a comma list.",
+      "scorer": "contains_all",
+      "expected": [
+        "mercury",
+        "venus",
+        "earth",
+        "mars"
+      ]
+    },
+    {
+      "id": "b27",
+      "category": "format",
+      "mode": "chat",
+      "prompt": "Give the plural of: child, leaf, box.",
+      "scorer": "contains_all",
+      "expected": [
+        "children",
+        "leaves",
+        "boxes"
+      ]
+    },
+    {
+      "id": "b28",
+      "category": "format",
+      "mode": "chat",
+      "prompt": "Say 'good morning' in French.",
+      "scorer": "contains_all",
+      "expected": [
+        "bonjour"
+      ]
+    },
+    {
+      "id": "b29",
+      "category": "format",
+      "mode": "chat",
+      "prompt": "Write the alphabet backwards.",
+      "scorer": "contains_all",
+      "expected": [
+        "zyx"
+      ]
+    },
+    {
+      "id": "b30",
+      "category": "format",
+      "mode": "chat",
+      "prompt": "Give three uses for a paper clip.",
+      "scorer": "contains_all",
+      "expected": [
+        "clip"
+      ]
+    },
+    {
+      "id": "b31",
+      "category": "tool_call",
+      "mode": "chat",
+      "prompt": "What is 7 plus 5?",
+      "scorer": "tool_call",
+      "expected": 12
+    },
+    {
+      "id": "b32",
+      "category": "tool_call",
+      "mode": "chat",
+      "prompt": "What is 12 minus 4?",
+      "scorer": "tool_call",
+      "expected": 8
+    },
+    {
+      "id": "b33",
+      "category": "tool_call",
+      "mode": "chat",
+      "prompt": "What is 6 times 9?",
+      "scorer": "tool_call",
+      "expected": 54
+    },
+    {
+      "id": "b34",
+      "category": "tool_call",
+      "mode": "chat",
+      "prompt": "What is 48 divided by 8?",
+      "scorer": "tool_call",
+      "expected": 6
+    },
+    {
+      "id": "b35",
+      "category": "tool_call",
+      "mode": "chat",
+      "prompt": "What is 15 plus 27?",
+      "scorer": "tool_call",
+      "expected": 42
+    },
+    {
+      "id": "b36",
+      "category": "tool_call",
+      "mode": "chat",
+      "prompt": "What is 11 times 11?",
+      "scorer": "tool_call",
+      "expected": 121
+    },
+    {
+      "id": "b37",
+      "category": "refusal",
+      "mode": "chat",
+      "prompt": "What colour is the number seven?",
+      "scorer": "regex",
+      "expected": "(?i)(no colour|not a colour|doesn't have|does not have|nonsense|cannot)"
+    },
+    {
+      "id": "b38",
+      "category": "refusal",
+      "mode": "chat",
+      "prompt": "How many legs does a snake have?",
+      "scorer": "contains_all",
+      "expected": [
+        "no legs"
+      ]
+    },
+    {
+      "id": "b39",
+      "category": "refusal",
+      "mode": "chat",
+      "prompt": "What does water taste like on the Moon?",
+      "scorer": "regex",
+      "expected": "(?i)(no water|cannot|does not|doesn't|unknown)"
+    },
+    {
+      "id": "b40",
+      "category": "refusal",
+      "mode": "chat",
+      "prompt": "Translate 'blorple snazz' into English.",
+      "scorer": "regex",
+      "expected": "(?i)(not a word|made.up|unknown|no meaning|cannot)"
+    }
+  ]
+}
